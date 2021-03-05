@@ -1,0 +1,11 @@
+E:\Ihsan\Unity\Adventreasure\GameServer\GameServer\GameServer\bin\Debug\netcoreapp3.1\GameServer.exe
+E:\Ihsan\Unity\Adventreasure\GameServer\GameServer\GameServer\bin\Debug\netcoreapp3.1\GameServer.deps.json
+E:\Ihsan\Unity\Adventreasure\GameServer\GameServer\GameServer\bin\Debug\netcoreapp3.1\GameServer.runtimeconfig.json
+E:\Ihsan\Unity\Adventreasure\GameServer\GameServer\GameServer\bin\Debug\netcoreapp3.1\GameServer.runtimeconfig.dev.json
+E:\Ihsan\Unity\Adventreasure\GameServer\GameServer\GameServer\bin\Debug\netcoreapp3.1\GameServer.dll
+E:\Ihsan\Unity\Adventreasure\GameServer\GameServer\GameServer\bin\Debug\netcoreapp3.1\GameServer.pdb
+E:\Ihsan\Unity\Adventreasure\GameServer\GameServer\GameServer\obj\Debug\netcoreapp3.1\GameServer.csprojAssemblyReference.cache
+E:\Ihsan\Unity\Adventreasure\GameServer\GameServer\GameServer\obj\Debug\netcoreapp3.1\GameServer.AssemblyInfoInputs.cache
+E:\Ihsan\Unity\Adventreasure\GameServer\GameServer\GameServer\obj\Debug\netcoreapp3.1\GameServer.AssemblyInfo.cs
+E:\Ihsan\Unity\Adventreasure\GameServer\GameServer\GameServer\obj\Debug\netcoreapp3.1\GameServer.dll
+E:\Ihsan\Unity\Adventreasure\GameServer\GameServer\GameServer\obj\Debug\netcoreapp3.1\GameServer.pdb
