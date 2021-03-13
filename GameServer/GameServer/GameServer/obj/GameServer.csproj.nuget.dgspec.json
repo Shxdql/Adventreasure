@@ -1,23 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "E:\\Ihsan\\Unity\\Adventreasure\\GameServer\\GameServer\\GameServer\\GameServer.csproj": {}
+    "D:\\Unity\\Adventreasure\\GameServer\\GameServer\\GameServer\\GameServer.csproj": {}
   },
   "projects": {
-    "E:\\Ihsan\\Unity\\Adventreasure\\GameServer\\GameServer\\GameServer\\GameServer.csproj": {
+    "D:\\Unity\\Adventreasure\\GameServer\\GameServer\\GameServer\\GameServer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\Ihsan\\Unity\\Adventreasure\\GameServer\\GameServer\\GameServer\\GameServer.csproj",
+        "projectUniqueName": "D:\\Unity\\Adventreasure\\GameServer\\GameServer\\GameServer\\GameServer.csproj",
         "projectName": "GameServer",
-        "projectPath": "E:\\Ihsan\\Unity\\Adventreasure\\GameServer\\GameServer\\GameServer\\GameServer.csproj",
-        "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
-        "outputPath": "E:\\Ihsan\\Unity\\Adventreasure\\GameServer\\GameServer\\GameServer\\obj\\",
+        "projectPath": "D:\\Unity\\Adventreasure\\GameServer\\GameServer\\GameServer\\GameServer.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "D:\\Unity\\Adventreasure\\GameServer\\GameServer\\GameServer\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
-        ],
         "configFilePaths": [
-          "C:\\Users\\hp\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -29,6 +26,7 @@
         },
         "frameworks": {
           "netcoreapp3.1": {
+            "targetAlias": "netcoreapp3.1",
             "projectReferences": {}
           }
         },
@@ -40,6 +38,7 @@
       },
       "frameworks": {
         "netcoreapp3.1": {
+          "targetAlias": "netcoreapp3.1",
           "imports": [
             "net461",
             "net462",
@@ -55,7 +54,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\3.1.100\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.201\\RuntimeIdentifierGraph.json"
         }
       }
     }
