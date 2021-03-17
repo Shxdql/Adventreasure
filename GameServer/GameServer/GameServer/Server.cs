@@ -15,13 +15,10 @@ namespace GameServer
         UdpClient listener = new UdpClient(port);
 
         string message;
-        string[] username, password;
+        PlayerData playerData;
 
         public void Start()
         {
-            username = new string[99];
-            password = new string[99];
-
             thread = new Thread(StartListen);
             thread.Start();
 
@@ -35,31 +32,27 @@ namespace GameServer
                 byte[] data = listener.Receive(ref sender);
 
                 Console.WriteLine("Received message from " + sender);
-                if (data.Length > 8)
-                {
-                    if (Encoding.ASCII.GetString(data, 0, 8) == "username")
-                    {
-                        Console.WriteLine("Set Username: " + Encoding.ASCII.GetString(data, 8, data.Length - 8));
-                    }
-                    else if (Encoding.ASCII.GetString(data, 0, 8) == "password")
-                    {
-                        Console.WriteLine("Set Password: " + Encoding.ASCII.GetString(data, 8, data.Length - 8));
-                    }
-                    else
-                    {
-                        message = Encoding.ASCII.GetString(data, 0, data.Length);
-                        Console.WriteLine(message);
 
-                        data = Encoding.ASCII.GetBytes(message);
-                        listener.Send(data, data.Length, sender);
-                    }
+                
+
+                if (SerializeSystem.Deserialize<string>(data) != null)
+                {
+                    string recv = SerializeSystem.Deserialize<string>(data);
+                    message = (string)recv;
+                    Console.WriteLine(message);
+
+                    data = SerializeSystem.Serialize(message);
+                    listener.Send(data, data.Length, sender);
                 }
                 else
                 {
-                    message = Encoding.ASCII.GetString(data, 0, data.Length);
+                    PlayerData recv = new PlayerData(SerializeSystem.Deserialize<PlayerData>(data));
+
+                    playerData = (PlayerData)recv;
+                    message = "Login Success";
                     Console.WriteLine(message);
 
-                    data = Encoding.ASCII.GetBytes(message);
+                    data = SerializeSystem.Serialize(message);
                     listener.Send(data, data.Length, sender);
                 }
             }

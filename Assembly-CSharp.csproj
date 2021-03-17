@@ -66,6 +66,8 @@
   <ItemGroup>
     <Compile Include="Assets\Script\ChatBox.cs" />
     <Compile Include="Assets\Script\ClientScript.cs" />
+    <Compile Include="Assets\Script\PlayerData.cs" />
+    <Compile Include="Assets\Script\SerializeSystem.cs" />
     <Reference Include="UnityEngine">
       <HintPath>C:/Program Files/Unity/Hub/Editor/2019.4.21f1/Editor/Data/Managed/UnityEngine/UnityEngine.dll</HintPath>
     </Reference>
