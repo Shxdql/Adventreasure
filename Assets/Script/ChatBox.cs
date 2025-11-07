@@ -26,9 +26,7 @@ public class ChatBox : MonoBehaviour
 
     public void Login()
     {
-        data = new PlayerData("", "");
-        data.username = username.text;
-        data.password = password.text;
+        data = new PlayerData(username.text, password.text);
         clientScript.Login(data);
     }
 

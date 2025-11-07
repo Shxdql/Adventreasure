@@ -43,4 +43,10 @@ public class ClientScript : MonoBehaviour
         data = SerializeSystem.SerializeData(playerData);
         socket.SendTo(data, data.Length, SocketFlags.None, ipEP);
     }
+
+    public void SendCommand(int x)
+    {
+        data = SerializeSystem.SerializeData(x);
+        socket.SendTo(data, data.Length, SocketFlags.None, ipEP);
+    }
 }

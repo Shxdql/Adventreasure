@@ -8,10 +8,10 @@ public static class SerializeSystem
 {
     public static byte[] SerializeData<T> (this T data)
     {
+        BinaryFormatter formatter = new BinaryFormatter();
+        formatter.Binder = new CustomBinder();
         using (MemoryStream memoryStream = new MemoryStream())
         {
-            BinaryFormatter formatter = new BinaryFormatter();
-            formatter.Binder = new CustomBinder();
             formatter.Serialize(memoryStream, data);
             return memoryStream.ToArray();
         }

@@ -10,10 +10,10 @@ namespace GameServer
     {
         public static byte[] Serialize<T> (this T obj)
         {
+            BinaryFormatter formatter = new BinaryFormatter();
+            formatter.Binder = new CustomBinder();
             using (MemoryStream memoryStream = new MemoryStream())
             {
-                BinaryFormatter formatter = new BinaryFormatter();
-                formatter.Binder = new CustomBinder();
                 formatter.Serialize(memoryStream, obj);
                 return memoryStream.ToArray();
             }
